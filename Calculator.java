@@ -9,6 +9,6 @@ class Calculator {
 
     public static void main(String[] args) {
         System.out.prinltn(sum(12,6));
-        System.out.prinltn(sub(12,6));
+        //System.out.prinltn(sub(12,6));
     }
 }
